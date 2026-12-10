@@ -376,6 +376,7 @@ Contributions to this list are welcome. Before submitting your suggestions, plea
 - [Synthesia](https://www.synthesia.io/) - Create videos from plain text in minutes.
 - [Colossyan](https://www.colossyan.com/) - Learning & Development focused video creator. Use AI avatars to create educational videos in multiple languages.
 - [Fliki](https://fliki.ai/) - Create text to video and text to speech content with ai powered voices in minutes.
+- [NENE Video](https://nene.video/saas-video-maker) - Browser-native 60fps AI SaaS video maker and motion graphics studio with synchronized audio and pay-as-you-go credits.
 - [Pictory](https://pictory.ai/) - Pictory's powerful AI enables you to create and edit professional quality videos using text.
 - [Pika](https://pika.art/) - An idea-to-video platform that brings your creativity to motion.
 - [HeyGen](https://app.heygen.com/) - Turn scripts into talking videos with customizable AI avatars in minutes.
